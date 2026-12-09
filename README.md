@@ -1,6 +1,10 @@
 # hyperframes-explains-itself
 
+[![CI](https://github.com/JuanTorchia/hyperframes-explains-itself/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanTorchia/hyperframes-explains-itself/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Use HyperFrames to explain HyperFrames.
+
+**Result:** versioned HTML sources, experiments, rendered MP4 evidence, and publication notes reproduce the tutorial claim. Start with the [example index](examples/README.md).
 
 This repository is a public, reproducible tutorial project. The experiment is to create a short technical video about HyperFrames using HyperFrames itself, while documenting the real setup, prompts, commands, decisions, mistakes, fixes, and final output.
 
