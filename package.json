@@ -80,8 +80,9 @@
     "three": "0.184.0"
   },
   "overrides": {
-    "hono": "4.13.13",
-    "@hono/node-server": "1.19.17",
+    "hono": "4.13.16",
+    "@hono/node-server": "2.1.11",
+    "basic-ftp": "6.2.4",
     "sharp": "0.35.5",
     "adm-zip": "0.6.1",
     "ip-address": "10.7.4",
