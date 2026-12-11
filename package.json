@@ -82,7 +82,10 @@
   "overrides": {
     "hono": "4.13.16",
     "@hono/node-server": "2.1.11",
+    "@puppeteer/browsers": "3.3.2",
     "basic-ftp": "6.2.4",
+    "ws": "8.23.2",
+    "zod": "4.6.7",
     "sharp": "0.35.5",
     "adm-zip": "0.6.1",
     "ip-address": "10.7.4",
