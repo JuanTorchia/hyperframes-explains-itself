@@ -80,7 +80,7 @@
     "three": "0.184.0"
   },
   "overrides": {
-    "hono": "4.13.16",
+    "hono": "4.13.26",
     "@hono/node-server": "2.1.11",
     "@puppeteer/browsers": "3.3.2",
     "basic-ftp": "6.2.4",
